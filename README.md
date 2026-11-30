@@ -1,7 +1,8 @@
 # One-Line Tech Roast
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
-[![repo](https://img.shields.io/badge/repo-one--line--tech--roast-green)](https://github.com/Naivexyz/one-line-tech-roast)
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/Naivexyz/one-line-tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/Naivexyz/one-line-tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
 > I asked the AI for one fact. It gave me three — all confident, none true.
 
